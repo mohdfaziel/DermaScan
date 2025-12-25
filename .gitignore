@@ -1,0 +1,47 @@
+# Ignore node_modules
+node_modules/
+
+# Ignore environment files
+.env
+.env.local
+.env.development
+.env.production
+
+# Ignore build files
+build/
+dist/
+
+# Ignore uploads
+uploads/
+*.jpg
+*.jpeg
+*.png
+*.gif
+
+# Ignore Python virtual environment
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore ML models (too large for git)
+ml_service/models/*.h5
+ml_service/models/*.pt
+
+# Keep these files
+!ml_service/models/.gitkeep
+!server/uploads/.gitkeep
+
+# Ignore logs
+*.log
+npm-debug.log*
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE files
+.vscode/
+.idea/
+*.swp
+*.swo

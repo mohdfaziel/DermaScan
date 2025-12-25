@@ -1,0 +1,121 @@
+================================================================================
+DermaScan - Model Evaluation Report
+================================================================================
+
+OVERALL PERFORMANCE
+--------------------------------------------------------------------------------
+Overall Accuracy:      0.1990 (19.90%)
+Macro Precision:       0.1833 (18.33%)
+Macro Recall:          0.1927 (19.27%)
+Macro F1-Score:        0.1501 (15.01%)
+Weighted Precision:    0.2337 (23.37%)
+Weighted Recall:       0.1990 (19.90%)
+Weighted F1-Score:     0.1783 (17.83%)
+
+DATASET INFORMATION
+--------------------------------------------------------------------------------
+Number of Classes:     23
+Training Samples:      15556
+Test Samples:          4001
+Image Size:            224x224
+
+TRAINING HISTORY
+--------------------------------------------------------------------------------
+Total Epochs:          10
+Final Train Accuracy:  0.3460
+Final Val Accuracy:    0.3709
+Final Train Loss:      2.0768
+Final Val Loss:        2.1158
+Best Val Accuracy:     0.3709
+Best Val Loss:         2.1158
+
+CLASS-WISE METRICS
+--------------------------------------------------------------------------------
+Class                                         Precision    Recall       F1-Score     Support   
+--------------------------------------------------------------------------------
+Acne and Rosacea Photos                       0.2440       0.2283       0.2359       311       
+Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions 0.1971       0.5174       0.2854       288       
+Atopic Dermatitis Photos                      0.1084       0.0732       0.0874       123       
+Bullous Disease Photos                        0.0625       0.0088       0.0155       113       
+Cellulitis Impetigo and other Bacterial Infections 0.0513       0.0274       0.0357       73        
+Eczema Photos                                 0.2882       0.4337       0.3463       309       
+Exanthems and Drug Eruptions                  0.1111       0.0495       0.0685       101       
+Hair Loss Photos Alopecia and other Hair Diseases 0.1200       0.6500       0.2026       60        
+Herpes HPV and other STDs Photos              0.0900       0.1863       0.1214       102       
+Light Diseases and Disorders of Pigmentation  0.1250       0.0839       0.1004       143       
+Lupus and other Connective Tissue diseases    0.0862       0.0476       0.0613       105       
+Melanoma Skin Cancer Nevi and Moles           0.1336       0.3362       0.1912       116       
+Nail Fungus and other Nail Disease            0.7554       0.5326       0.6247       261       
+Poison Ivy Photos and other Contact Dermatitis 0.0743       0.2308       0.1124       65        
+Psoriasis pictures Lichen Planus and related diseases 0.2941       0.0284       0.0518       352       
+Scabies Lyme Disease and other Infestations and Bites 0.2500       0.0556       0.0909       108       
+Seborrheic Keratoses and other Benign Tumors  0.3204       0.0962       0.1480       343       
+Systemic Disease                              0.2340       0.2895       0.2588       152       
+Tinea Ringworm Candidiasis and other Fungal Infections 0.1500       0.0277       0.0468       325       
+Urticaria Hives                               0.0606       0.3396       0.1029       53        
+Vascular Tumors                               0.0471       0.0331       0.0388       121       
+Vasculitis Photos                             0.1714       0.0571       0.0857       105       
+Warts Molluscum and other Viral Infections    0.2411       0.0993       0.1406       272       
+
+================================================================================
+CLASSIFICATION REPORT
+================================================================================
+
+                                                                    precision    recall  f1-score   support
+
+                                           Acne and Rosacea Photos     0.2440    0.2283    0.2359       311
+Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions     0.1971    0.5174    0.2854       288
+                                          Atopic Dermatitis Photos     0.1084    0.0732    0.0874       123
+                                            Bullous Disease Photos     0.0625    0.0088    0.0155       113
+                Cellulitis Impetigo and other Bacterial Infections     0.0513    0.0274    0.0357        73
+                                                     Eczema Photos     0.2882    0.4337    0.3463       309
+                                      Exanthems and Drug Eruptions     0.1111    0.0495    0.0685       101
+                 Hair Loss Photos Alopecia and other Hair Diseases     0.1200    0.6500    0.2026        60
+                                  Herpes HPV and other STDs Photos     0.0900    0.1863    0.1214       102
+                      Light Diseases and Disorders of Pigmentation     0.1250    0.0839    0.1004       143
+                        Lupus and other Connective Tissue diseases     0.0862    0.0476    0.0613       105
+                               Melanoma Skin Cancer Nevi and Moles     0.1336    0.3362    0.1912       116
+                                Nail Fungus and other Nail Disease     0.7554    0.5326    0.6247       261
+                    Poison Ivy Photos and other Contact Dermatitis     0.0743    0.2308    0.1124        65
+             Psoriasis pictures Lichen Planus and related diseases     0.2941    0.0284    0.0518       352
+             Scabies Lyme Disease and other Infestations and Bites     0.2500    0.0556    0.0909       108
+                      Seborrheic Keratoses and other Benign Tumors     0.3204    0.0962    0.1480       343
+                                                  Systemic Disease     0.2340    0.2895    0.2588       152
+            Tinea Ringworm Candidiasis and other Fungal Infections     0.1500    0.0277    0.0468       325
+                                                   Urticaria Hives     0.0606    0.3396    0.1029        53
+                                                   Vascular Tumors     0.0471    0.0331    0.0388       121
+                                                 Vasculitis Photos     0.1714    0.0571    0.0857       105
+                        Warts Molluscum and other Viral Infections     0.2411    0.0993    0.1406       272
+
+                                                          accuracy                         0.1990      4001
+                                                         macro avg     0.1833    0.1927    0.1501      4001
+                                                      weighted avg     0.2337    0.1990    0.1783      4001
+
+================================================================================
+ROC AUC SCORES (One-vs-Rest)
+================================================================================
+Acne and Rosacea Photos                            AUC = 0.7690
+Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions AUC = 0.7811
+Atopic Dermatitis Photos                           AUC = 0.7433
+Bullous Disease Photos                             AUC = 0.6547
+Cellulitis Impetigo and other Bacterial Infections AUC = 0.6414
+Eczema Photos                                      AUC = 0.7632
+Exanthems and Drug Eruptions                       AUC = 0.7923
+Hair Loss Photos Alopecia and other Hair Diseases  AUC = 0.8850
+Herpes HPV and other STDs Photos                   AUC = 0.7276
+Light Diseases and Disorders of Pigmentation       AUC = 0.6856
+Lupus and other Connective Tissue diseases         AUC = 0.6164
+Melanoma Skin Cancer Nevi and Moles                AUC = 0.7806
+Nail Fungus and other Nail Disease                 AUC = 0.8777
+Poison Ivy Photos and other Contact Dermatitis     AUC = 0.7265
+Psoriasis pictures Lichen Planus and related diseases AUC = 0.6333
+Scabies Lyme Disease and other Infestations and Bites AUC = 0.7105
+Seborrheic Keratoses and other Benign Tumors       AUC = 0.7737
+Systemic Disease                                   AUC = 0.7676
+Tinea Ringworm Candidiasis and other Fungal Infections AUC = 0.5990
+Urticaria Hives                                    AUC = 0.7993
+Vascular Tumors                                    AUC = 0.6370
+Vasculitis Photos                                  AUC = 0.7488
+Warts Molluscum and other Viral Infections         AUC = 0.6892
+
+Mean AUC: 0.7306

@@ -1,0 +1,6 @@
+DermaScan - EfficientNetB0 Evaluation Report
+============================================================
+
+Overall Accuracy: 0.3848
+Macro F1 Score:   0.3544
+
